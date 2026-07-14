@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# per-job working files and outputs
+build/
+input.*
+output.*
+*.mp4
+*.mov
+*.wav
+
+# python / os cruft
+**/__pycache__/
+*.pyc
+.DS_Store

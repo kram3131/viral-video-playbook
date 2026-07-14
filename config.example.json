@@ -1,0 +1,39 @@
+{
+  "_comment": "Worked example = the Prague hostel story, ~90s tight cut. Copy to config.json and edit. Set keep_ranges to [] for the WHOLE video. All t0/t1 are seconds on the BASE (post-cut) timeline -- read build/sentences_base.txt after build_base.py to choose them.",
+
+  "source": "input.mp4",
+  "output": "story_tight.mp4",
+  "work_dir": "build",
+  "width": 720,
+  "height": 1280,
+  "whisper_model": "base.en",
+
+  "keep_ranges": [[0, 12.95], [77.36, 96.32], [102.6, 162.7]],
+
+  "corrections_single": { "BAD": "BED", "HOSTILE": "HOSTEL" },
+  "corrections_phrase": [
+    [["SHITTY", "DEN"], ["SHIT-EATING"]],
+    [["FIGHTER", "FLIGHT"], ["FIGHT", "OR", "FLIGHT"]]
+  ],
+
+  "caption": {
+    "base_size": 54,
+    "max_line_width": 600,
+    "words_per_line": 3,
+    "y_center": 1010,
+    "highlight_hex": "#FFE84D"
+  },
+
+  "broll": [
+    { "name": "prague",  "queries": ["prague night street", "cobblestone alley night europe"], "t0": 0.6,  "t1": 3.2 },
+    { "name": "pray",    "queries": ["woman praying hands", "person praying faith"],            "t0": 16.8, "t1": 19.5 },
+    { "name": "hostel",  "file": "neon_hostel.png",                                             "t0": 37.9, "t1": 40.5 },
+    { "name": "bunk",    "queries": ["hostel dorm bunk beds backpack", "dormitory bunk room"],  "t0": 74.1, "t1": 76.9 },
+    { "name": "sunrise", "queries": ["sunrise city rooftops", "golden sunrise skyline"],        "t0": 86.8, "t1": 89.8 }
+  ],
+
+  "cards": [
+    { "text": "PRAGUE, CZECH REPUBLIC", "size": 42, "t0": 0.8, "t1": 4.5, "y": 150 },
+    { "text": "ALONE AT AGE 20",        "size": 52, "t0": 6.4, "t1": 8.6, "y": 150 }
+  ]
+}
